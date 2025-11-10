@@ -6,19 +6,20 @@ using namespace std;
 
 int main()
 {
-	cout << "Pattern A\n";
-	for (int a = 1; a <= 10; a++)
+	int a, b;
+	cout << "Pattern A\n\n";
+	for (a = 1; a <= 10; a++)
 	{
-		for (int b = 0; b < 1; b++)
+		for (b = 0; b < a; b++)
 		{
 			cout << "+";
 		}
 		cout << "\n";
 	}
-	cout << "Pattern B\n";
-	for (int a = 10; a >= 1; a--)
+	cout << "\nPattern B\n\n";
+	for (a = 10; a >= 1; a--)
 	{
-		for (int b = 0; b < 1; b++)
+		for (b = 0; b < a; b++)
 		{
 			cout << "+";
 		}
